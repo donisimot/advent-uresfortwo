@@ -20,7 +20,7 @@ window.ADVENT = {
 
 
   // TESTING: set to a number (e.g. 12) to pretend it's Dec 12. Set back to null before sending to Clare!
-  TEST_DAY: 28,
+  TEST_DAY: null,
 
   /* ---------- YOUR OWN IMAGES ----------
      Leave as null to keep the built-in hand-drawn look.
